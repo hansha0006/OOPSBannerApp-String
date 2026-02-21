@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /**
  * OOPSBannerApp UC3 – OOPS Banner Display using String.join()
  *
@@ -32,5 +33,10 @@ public class OOPSBannerApp {
 
         System.out.println(String.join("",
                 "  ***  ", "  ***  ", " *     ", " ***** "));
+=======
+public class OOPSBannerApp {
+    public static void main(String[] args) {
+        System.out.println("OOPS");
+>>>>>>> da2dd503fade4be5dd937367a72a5ffd604addfb
     }
 }
